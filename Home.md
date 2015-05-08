@@ -8,3 +8,4 @@ Welcome to the smartcardpp wiki!
    Set SMARTCARDPP_NOPINPAD = 1 enviroment variable
 ### Turn on extended APDU
   Set SMARTCARDPP_EXTAPDU = 1 enviroment variable
+Error 0x0000045d is returned when used with reader without extended APDU support.
