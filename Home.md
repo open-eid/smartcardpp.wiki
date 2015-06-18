@@ -23,3 +23,6 @@ Retrieve ATR.
 
 If card version detection failed, card version is set to VER_INVALID. This does not block usage of library function, and it is assumed that card is EstEID card with 2K key.
 Additionaly to this in some places(EstEIDManager::readCardID and EstEIDManager::readCardName) first symbol of Card Number is checked to determine if it is a Digi-ID card or ordinary ID-Card
+
+### Links
+https://github.com/OpenSC/OpenSC/wiki/Estonian-eID-(EstEID)
